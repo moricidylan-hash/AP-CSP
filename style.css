@@ -1,0 +1,64 @@
+@charset "utf-8";
+
+body { 
+	background-color: aqua;
+	text-decoration-line:overline underline;
+	text-decoration-color:azure;
+	text-shadow: 2px 2px 3px darkcyan;
+	
+}
+
+h1 {
+	color:darkcyan;
+	text-align: center;
+}
+
+img {
+	width:200px;
+	align-items:center
+	
+}
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Fixed Vertical Navbar */
+    .sidenav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 220px;
+      background-color: darkcyan;
+      padding-top: 30px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Navigation Links */
+    .sidenav a {
+      padding: 15px 25px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      color: aqua;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    /* Hover & Active States */
+    .sidenav a:hover,
+    .sidenav a.active {
+      background-color: aqua;
+      color: darkcyan;
+    }
+
+    /* Main Content Offset */
+    .main-content {
+      margin-left: 220px;
+      padding: 30px;
+
