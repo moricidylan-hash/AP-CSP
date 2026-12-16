@@ -40,6 +40,7 @@ img {
   height: 100vh;
   background-color: darkcyan;
   display: flex;
+	flex-direction: column; /* Stacks links vertically */
 }
 
 /* Navigation Links */
@@ -51,6 +52,11 @@ img {
   font-weight: bold;
   padding: 16px 24px;
   transition: background-color 0.3s, color 0.3s;
+}
+/* Pushes main content to the right so it doesn't hide behind the sidebar */
+.main-content {
+  margin-left: 220px;
+  padding: 20px;
 }
 
 
