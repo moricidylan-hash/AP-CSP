@@ -12,6 +12,9 @@ h1 {
 	color:darkcyan;
 	text-align: center;
 }
+h2 {
+	color:darkcyan;
+}
 
 img {
 	width:200px;
@@ -26,39 +29,33 @@ img {
       font-family: Arial, sans-serif;
     }
 
-    /* Fixed Vertical Navbar */
-    .sidenav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 100vh;
-      width: 220px;
-      background-color: darkcyan;
-      padding-top: 30px;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
-    }
 
-    /* Navigation Links */
-    .sidenav a {
-      padding: 15px 25px;
-      text-decoration: none;
-      font-size: 18px;
-      font-weight: bold;
-      color: aqua;
-      transition: background-color 0.3s, color 0.3s;
-    }
 
-    /* Hover & Active States */
-    .sidenav a:hover,
-    .sidenav a.active {
-      background-color: aqua;
-      color: darkcyan;
-    }
+/* Vertical Navigation Bar */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  background-color: darkcyan;
+  display: flex;
+}
 
-    /* Main Content Offset */
-    .main-content {
-      margin-left: 220px;
-      padding: 30px;
+/* Navigation Links */
+.sidenav a {
+  color: aqua;
+  text-decoration: none;
+  text-shadow: none; /* Keeps text crisp if body has text-shadow */
+  font-size: 18px;
+  font-weight: bold;
+  padding: 16px 24px;
+  transition: background-color 0.3s, color 0.3s;
+}
 
+
+
+
+iframe {
+	align-items: center
+}
